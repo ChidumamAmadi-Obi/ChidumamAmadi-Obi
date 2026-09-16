@@ -37,10 +37,10 @@
       
 ### About Me
 -  Hardware Verification Engineering Intern @ Silansys
--  3rd Year Mechatronics Student @ Technological University Dublin
+-  4th Year Mechatronics Student @ Technological University Dublin
 -  Focused on robotics, hardware engineering, and low-level firmware
 -  Actively building projects that combine electronics, software, and mechanical design
--  Currently learning about NVM & SRAM memory verification
+-  Currently learning about FPGA technology in Embedded Systems
 
 ### Current Projects
 - [**FIR Filter Accelerator**](https://github.com/ChidumamAmadi-Obi/FIR-Accelerator): Custom accelerator for the PULP cv32e40x core. RTL, driver and example application with X-HEEP.
